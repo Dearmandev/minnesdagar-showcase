@@ -1,6 +1,6 @@
 # Minnesdagar — showcase
 
-> A picture diary for an iPad that helps a young person with severe disabilities remember their day. Staff AirDrop photos, the app files them by date in a colour-coded Swedish calendar, and it reads the captions aloud in a natural Swedish voice. **Nothing ever leaves the device.**
+> A picture diary for an iPad that helps a young person look back on their day. Staff AirDrop photos, the app files them by date in a colour-coded Swedish calendar, and it reads the captions aloud in a natural Swedish voice. **Nothing ever leaves the device.**
 
 **Status:** In development. The first build is done and is being tested by the assistance team and family.
 
@@ -39,7 +39,7 @@ flowchart LR
 
 ## Design decisions
 
-- **No network code at all.** The data is about a child with a disability in Sweden, which makes it sensitive under GDPR. The simplest way to protect it is for the app never to be able to send it anywhere. Photos are encrypted on the device and left out of iCloud backup.
+- **No network code at all.** The photos are of a child and are kept as part of a care service in Sweden, which makes them sensitive personal data under GDPR. The simplest way to protect it is for the app never to be able to send it anywhere. Photos are encrypted on the device and left out of iCloud backup.
 - **A voice that "just works".** The built-in iPad voice for Swedish sounded robotic, and the better voices need a download hidden deep in Settings. So the app ships its own voice: Piper's Swedish NST model, trained by KBLab at the National Library of Sweden on public-domain data, running on the device through sherpa-onnx. A native Swedish speaker picked the reading speed by ear, 1.10× normal.
 - **Built for the hardware schools actually have.** It runs on iPadOS 16, which reaches back to the 2017 iPad. It's landscape only on the iPad and has a compact portrait layout on the iPhone, so staff and families can try it on their own phones.
 - **Legal research before code.** Swedish data protection, social care confidentiality and accessibility law shaped the design. The person who runs the care service is the data controller, and the app is built to make their impact assessment easy to write.
