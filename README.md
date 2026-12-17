@@ -1,3 +1,5 @@
+<img src="assets/minnesdagar-icon.png" alt="Minnesdagar app icon: a gold M inside a ring of the seven weekday colours" width="96" align="right">
+
 # Minnesdagar — showcase
 
 > A picture diary for an iPad that helps a young person look back on their day. Staff AirDrop photos, the app files them by date in a colour-coded Swedish calendar, and it reads the captions aloud in a natural Swedish voice. **Nothing ever leaves the device.**
