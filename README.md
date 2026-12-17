@@ -49,7 +49,7 @@ flowchart LR
 
 - It hasn't been used for daily life yet. Testing with the team is just starting.
 - Without a paid Apple Developer account, testers install it with a free Apple Account, and the app has to be renewed every 7 days. The long-term route is for the care provider to distribute it through their device management.
-- The old app had a week view, video and a built-in camera. Minnesdagar doesn't have those yet.
+- Minnesdagar doesn't have a week view or video yet.
 
 ## Lesson
 
