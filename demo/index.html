@@ -93,10 +93,13 @@ textarea{width:100%;min-height:84px;border:1px solid #d9ccb0;border-radius:10px;
 .toast i b{display:block;height:100%;width:0;background:#e3c48f}
 input[type=range]{width:100%;accent-color:#2f4a2c}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.banner{position:fixed;top:0;left:0;right:0;background:#2f4a2c;color:#f3ecdc;text-align:center;font-size:13px;padding:5px 10px;z-index:50;letter-spacing:.02em}
+body{padding-top:34px}
+.wm{position:absolute;inset:0;pointer-events:none;z-index:30;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='160'%3E%3Ctext x='10' y='90' transform='rotate(-18 210 80)' font-family='Jost,sans-serif' font-size='16' font-weight='600' fill='%233b2a1a'%3EDEMO · © LONG ARM CREATIVE · EXAMPLE DATA%3C/text%3E%3C/svg%3E")}
 /* iPhone-like layout on narrow screens: month first, tap a day to open it */
 @media (max-width:760px){
-  body{padding:8px}
-  .ipad{aspect-ratio:auto;height:calc(100vh - 16px);max-height:900px;width:min(430px,100%);border-radius:40px;padding:12px}
+  body{padding:40px 8px 8px}
+  .ipad{aspect-ratio:auto;height:calc(100vh - 48px);max-height:900px;width:min(430px,100%);border-radius:40px;padding:12px}
   .screen{border-radius:30px}
   .panel{position:absolute;inset:0;width:auto;min-width:0;z-index:4;display:none}
   .screen.dayopen .panel{display:flex}
@@ -129,7 +132,9 @@ input[type=range]{width:100%;accent-color:#2f4a2c}
 </style>
 </head>
 <body>
+<div class="banner">Fungerande demo · påhittade bilder · ingenting lämnar din webbläsare</div>
 <div class="ipad"><div class="screen" id="screen">
+  <div class="wm" aria-hidden="true"></div>
   <div class="panel" id="panel">
     <div class="head">
       <button class="icon back" id="back" aria-label="Tillbaka till månaden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>

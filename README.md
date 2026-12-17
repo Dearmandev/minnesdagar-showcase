@@ -2,7 +2,7 @@
 
 > A picture diary for an iPad that helps a young person look back on their day. Staff AirDrop photos, the app files them by date in a colour-coded Swedish calendar, and it reads the captions aloud in a natural Swedish voice. **Nothing ever leaves the device.**
 
-**Status:** In development. The first build is done and is being tested by the assistance team and family.
+**Status:** Alpha. The first build is done and is being tested by the assistance team and family.
 
 **[▶ Try the clickable demo](https://dearmandev.github.io/minnesdagar-showcase/demo/)**. It works like the app. Tap a day, open a picture, type a caption and hear it read aloud, add your own pictures, then press Titta. The pictures are made up and star Moppe, Long Arm Creative's cat.
 
