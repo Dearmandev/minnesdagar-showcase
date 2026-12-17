@@ -35,7 +35,18 @@ flowchart LR
 - **Captions read aloud.** The app has its own Swedish neural voice built in, so it needs no download, no internet and no settings. Staff can also record a caption in their own voice.
 
 ![Titta, the viewing mode](assets/minnesdagar-titta.png)
-*Titta: one picture at a time, read aloud, with buttons sized for hands that find small targets hard.*
+*Titta: one picture at a time, read aloud, with big buttons and nothing to get lost in.*
+
+## Built for different abilities
+
+Minnesdagar is meant to be used by people with very different abilities: the young person, their assistants and their family. Accessibility was part of the design from the first sketch.
+
+- **Hear it, don't just read it.** Every caption can be read aloud by a natural Swedish voice built into the app. Staff can also record a caption in their own voice, which plays first. The reading speed is adjustable.
+- **Big, forgiving controls.** In Titta, the four buttons are large enough for hands that find small targets hard. Closing needs a two-second hold, so a stray tap never throws anyone out.
+- **Colour plus words.** The weekday colours are always paired with the weekday name and the date, so nothing relies on colour alone.
+- **VoiceOver throughout.** Every control has a Swedish label. A calendar day reads as, for example, "torsdag 17 december, idag, 4 bilder", and a photo as "Bild 2 av 4" followed by its caption. Reading aloud and moving a photo to the bin are available as VoiceOver actions.
+- **Text that grows.** All text follows the iPad's text size setting.
+- **A calm pace.** Titta can play the whole day by itself, with an adjustable pause between pictures, and ends with a gentle closing card.
 
 ## Design decisions
 
