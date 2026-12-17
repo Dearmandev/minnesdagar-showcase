@@ -4,7 +4,7 @@
 
 **Status:** In development. The first build is done and is being tested by the assistance team and family.
 
-**[▶ Try the clickable demo](https://dearmandev.github.io/minnesdagar-showcase/demo/)** (made-up pictures: tap a day, reorder photos, press a speaker to hear the voice, then press Titta)
+**[▶ Try the clickable demo](https://dearmandev.github.io/minnesdagar-showcase/demo/)**. It works like the app. Tap a day, open a picture, type a caption and hear it read aloud, add your own pictures, then press Titta. The pictures are made up and star Moppe, Long Arm Creative's cat.
 
 ![Clicking through the Minnesdagar demo](assets/minnesdagar-demo.gif)
 
@@ -16,6 +16,9 @@ A personal assistance team in Sweden used a free iPad app to keep a picture diar
 
 ![The calendar with a day open, sample with made-up pictures](assets/minnesdagar-calendar.png)
 *The month in the Swedish weekday colours, with the chosen day on the left. Every picture here is made up.*
+
+![Typing a caption in the demo](assets/minnesdagar-caption.png)
+*Type a caption and press Läs upp. In the demo, the app's own Swedish voice runs inside the browser, and nothing is sent anywhere.*
 
 ## How it works
 
@@ -58,6 +61,7 @@ Minnesdagar is meant to be used by people with very different abilities: the you
 
 ## Honest limitations
 
+- The demo downloads the voice once (about 75 MB) before it can read a caption you've typed. The demo captions are pre-recorded, so they play straight away.
 - It hasn't been used for daily life yet. Testing with the team is just starting.
 - Without a paid Apple Developer account, testers install it with a free Apple Account, and the app has to be renewed every 7 days. The long-term route is for the care provider to distribute it through their device management.
 - Minnesdagar doesn't have a week view or video yet.
